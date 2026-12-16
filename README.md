@@ -5,6 +5,7 @@
 | 1 | Простая LLM-модель для предсказания следующего слова | [корень репозитория](test_llm.py) |
 | 2 | Генерация тестовых сценариев формы регистрации с Ollama | [hw2-ollama-scenarios](hw2-ollama-scenarios/) |
 | 3 | Генерация API-автотестов с Ollama в Docker | [hw3-docker-api-tests](hw3-docker-api-tests/) |
+| 4 | Ассистент по управлению web-сервером на Ollama | [hw4-assistant](hw4-assistant/) |
 
 ---
 
